@@ -965,6 +965,28 @@
       ],
       "version": "1.4.0",
       "min_plugin_api_version": "1.0.0"
+    },
+    {
+      "id": "qwq416.teamwork",
+      "name": {
+        "default": "Agent Teamwork",
+        "zh-CN": "智能体团队协作"
+      },
+      "description": {
+        "default": "An executable multi-agent workflow with in-process agent group chat, peer-to-peer Q&A messaging, default-on configurable kickoff discussions, user-selected model pools, resilient model routing, serialized versioned checkpoints, permission-checked host tools, resumable state, and streamed progress.",
+        "zh-CN": "可执行的多智能体团队工作流：支持子代理群聊讨论会（默认开启、可手动关闭）、进程内点对点互聊与消息总线、防死循环熔断、用户选择模型池、韧性模型路由、串行化版本检查点、宿主权限工具、断点续跑与实时进度。"
+      },
+      "author": "qwq416",
+      "repository": "https://github.com/QWQ416/aicode-",
+      "license": "MIT",
+      "tags": [
+        "agent",
+        "tool",
+        "skill",
+        "integration"
+      ],
+      "version": "1.7.4",
+      "min_plugin_api_version": "1.0.0"
     }
   ]
 }
