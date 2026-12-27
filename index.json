@@ -47,8 +47,8 @@
         "zh-CN": "AiCode 桌宠（多桌宠）"
       },
       "description": {
-        "default": "Floating desktop pets for AiCode. Transparent animations react to agent activity, mood and sleep; work-status text can sit above the pet or at its feet, and lines written by the model are spoken through TTS or an MCP voice tool. Optional 16 AI Sisters character pack: switch the pet character, or show up to 3 characters on screen at once, with mirror-accelerated downloads and per-character animation lists.",
-        "zh-CN": "AiCode 悬浮桌宠：透明动画随 AI 运行状态联动心情与睡眠；可在头顶或脚底显示工作状态文字，台词由模型生成并经 TTS 或 MCP 语音朗读。可选 16 位 AI 姐妹角色包：可切换桌宠角色，或最多 3 位角色同屏；支持镜像加速下载与按角色查看动画清单。"
+        "default": "Floating desktop pets for AiCode. Transparent animations react to agent activity, mood and sleep; work-status text can sit above the pet or at its feet, and lines written by the model are spoken through TTS or an MCP voice tool. Optional 16 AI Sisters character pack: switch the pet character, or show up to 3 characters on screen at once, with independent settings, bond levels, milestones, animation previews, playlists and scheduled quiet hours.",
+        "zh-CN": "AiCode 悬浮桌宠：透明动画随 AI 运行状态联动心情与睡眠；可在头顶或脚底显示工作状态文字，台词由模型生成并经 TTS 或 MCP 语音朗读。可选 16 位 AI 姐妹角色包：可切换桌宠角色，或最多 3 位角色同屏；支持独立设置、陪伴记录与亲密度、角色图鉴、动画预览与点播、自定义随机池、快捷菜单和定时免打扰。"
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
@@ -58,7 +58,7 @@
         "ui",
         "other"
       ],
-      "version": "1.6.9"
+      "version": "2.0.3"
     },
     {
       "id": "wxichen.guizang-design",
@@ -80,7 +80,7 @@
         "ui",
         "tool"
       ],
-      "version": "1.1.3"
+      "version": "1.1.5"
     },
     {
       "id": "jieapi.cpa-gateway",
@@ -101,7 +101,7 @@
         "tool",
         "ui"
       ],
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "id": "dsh.purge",
@@ -256,7 +256,7 @@
         "tool",
         "ui"
       ],
-      "version": "0.1.1"
+      "version": "0.1.2"
     },
     {
       "id": "jieapi.newapi-gateway",
@@ -277,7 +277,7 @@
         "tool",
         "ui"
       ],
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "id": "jieapi.github",
@@ -480,7 +480,7 @@
         "provider",
         "integration"
       ],
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "id": "jieapi.vue-language",
@@ -543,7 +543,7 @@
         "tool",
         "integration"
       ],
-      "version": "1.6.1",
+      "version": "1.6.3",
       "min_plugin_api_version": "1.0.0"
     },
     {
@@ -586,7 +586,7 @@
         "ui",
         "tool"
       ],
-      "version": "1.0.3",
+      "version": "1.0.5",
       "min_plugin_api_version": "1.0.0"
     },
     {
@@ -634,8 +634,8 @@
         "zh-CN": "QQ / 微信桥接"
       },
       "description": {
-        "default": "Turn QQ and WeChat into AiCode channels: message the bot and it runs the task, sends the result back, and moves images and files both ways. Both support several bot accounts at once, each pinnable to one session.",
-        "zh-CN": "把 QQ 与微信接成 AiCode 的入口：私聊发消息即可执行任务，结果回传，图片与文件双向收发。QQ 与微信都能同时挂多个账号，每个账号可固定到一个会话。"
+        "default": "Turn QQ and WeChat into AiCode channels: message the bot and it runs the task, sends the result back, and moves images and files both ways. QQ group chats support @bot triggers for allowlisted groups, each group with its own session. Both QQ and WeChat support several bot accounts at once, each pinnable to one session.",
+        "zh-CN": "把 QQ 与微信接成 AiCode 的入口：私聊发消息即可执行任务，结果回传，图片与文件双向收发。QQ 群聊支持群白名单内 @机器人 触发，每个群独立会话。QQ 与微信都能同时挂多个账号，每个账号可固定到一个会话。"
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
@@ -646,7 +646,7 @@
         "integration",
         "tool"
       ],
-      "version": "1.5.3"
+      "version": "1.6.2"
     },
     {
       "id": "aiverse.qq-bot",
@@ -705,7 +705,7 @@
       "tags": [
         "ui"
       ],
-      "version": "1.1.0",
+      "version": "1.1.1",
       "min_plugin_api_version": "1.0.0"
     },
     {
@@ -748,7 +748,7 @@
         "ui",
         "tool"
       ],
-      "version": "1.3.0",
+      "version": "1.4.0",
       "min_plugin_api_version": "1.0.0"
     },
     {
@@ -774,13 +774,13 @@
     {
       "id": "losting886.shortflow",
       "name": {
-        "default": "ShortFlow · 全新升级",
-        "zh-CN": "流光 · 短视频 [全新升级]",
-        "en": "ShortFlow [New Upgrade]"
+        "default": "ShortFlow",
+        "zh-CN": "流光 · 短视频",
+        "en": "ShortFlow"
       },
       "description": {
         "default": "A Bilibili-style client inside AiCode: five bottom-tab pages, a full video detail page (intro, collection, tags, related videos, like/coin/favorite/follow/share, UP card), Bilibili-style comments with reply previews and reply pages, plus an AI session dock with streaming answer and todo list. All panels are full pages, never modal sheets.",
-        "zh-CN": "把 B 站搬进 AiCode：仿 B 站首页/排行/搜索/我的/设置五个底部导航页，点击视频进入完整详情页（简介、合集、标签、相关推荐、点赞投币收藏关注分享、UP 主卡片），评论区仿 B 站支持楼中楼预览与回复页；播放页顶部 AI 工作台实时显示多会话状态、任务清单与流式正文，可折叠且可调透明度与高度；支持扫码/Cookie 登录、系统悬浮窗（可拖动、可关闭）、断点续播等 50+ 项功能与 30+ 项设置。"
+        "zh-CN": "把 B 站搬进 AiCode：五大底部导航 + 支持扩展插件自动挂载（安装 Toy 乐园插件后底部自动多出「Toy」导航栏），兼容 AiCode 1.16 本地打包 Vue 规范，包含完整视频详情、B站评论、AI 工作台、扫码/Cookie 登录、悬浮窗与断点续播。"
       },
       "author": "losting886",
       "repository": "https://github.com/losting886/shortflow",
@@ -790,7 +790,7 @@
         "ui",
         "integration"
       ],
-      "version": "3.0.0"
+      "version": "3.1.3"
     },
     {
       "id": "lianghuan2191-hub.checkin-gateway",
@@ -812,7 +812,7 @@
         "tool",
         "ui"
       ],
-      "version": "1.4.4",
+      "version": "1.4.6",
       "min_plugin_api_version": "1.0.0"
     },
     {
@@ -853,7 +853,7 @@
         "provider",
         "integration"
       ],
-      "version": "1.0.186",
+      "version": "1.0.203",
       "logo": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/assets/vanta.gateway.png"
     },
     {
@@ -896,7 +896,7 @@
         "ui",
         "provider"
       ],
-      "version": "1.0.27",
+      "version": "1.2.2",
       "min_plugin_api_version": "1.0.0"
     },
     {
@@ -906,8 +906,8 @@
         "zh-CN": "工作流面板"
       },
       "description": {
-        "default": "Build and run node-based workflows mixing shell commands, AI prompts, conditions, logic and extraction nodes, with AI CRUD tools and a workflow development skill.",
-        "zh-CN": "在项目工具抽屉里用节点画布编排并运行由 Shell、AI、条件、逻辑与运算节点组成的工作流，并提供 AI 管理工作流工具与开发 Skill。"
+        "default": "Build and run node-based workflows mixing shell commands, AI prompts, conditions, logic and extraction nodes. Runs in a resident background runtime with manual, scheduled and event triggers, plus AI CRUD tools and a workflow development skill.",
+        "zh-CN": "在侧栏工作流面板中用节点画布编排并后台运行由 Shell、AI、条件、逻辑与运算节点组成的工作流，支持定时/事件触发、并行运行、撤销重做与 AI 管理工作流工具。"
       },
       "author": "xixia666",
       "repository": "https://github.com/xixia666/workflow-panel",
@@ -918,7 +918,7 @@
         "tool",
         "ui"
       ],
-      "version": "1.9.8",
+      "version": "2.0.0",
       "min_plugin_api_version": "1.0.0"
     },
     {
@@ -939,6 +939,138 @@
       "tags": [
         "tool",
         "skill"
+      ],
+      "version": "1.0.2",
+      "min_plugin_api_version": "1.0.0"
+    },
+    {
+      "id": "lianghuan2191-hub.qiguang-ui",
+      "name": {
+        "default": "Qiguang Interface Studio",
+        "zh-CN": "栖光 UI 工坊"
+      },
+      "description": {
+        "default": "An AiCode interface studio with offline design references, a curated style atlas, review checklists and optional current-workspace AI analysis of user-selected files and HTTPS references.",
+        "zh-CN": "面向 AiCode 的界面设计工坊：提供离线设计方向、知识检索和风格图鉴，也可读取当前工作区中用户指定的文件、引用单个 HTTPS 网页并发送给工作区 AI。体验审查只生成待人工核对清单。"
+      },
+      "author": "lianghuan2191-hub",
+      "repository": "https://github.com/lianghuan2191-hub/aicode-ui",
+      "logo": "https://raw.githubusercontent.com/lianghuan2191-hub/aicode-ui/main/qiguang-ui-studio/icons/qiguang-ui-256.png",
+      "homepage": "https://github.com/lianghuan2191-hub/aicode-ui",
+      "license": "SEE LICENSE",
+      "tags": [
+        "tool",
+        "skill",
+        "ui"
+      ],
+      "version": "1.4.0",
+      "min_plugin_api_version": "1.0.0"
+    },
+    {
+      "id": "qwq416.teamwork",
+      "name": {
+        "default": "Agent Teamwork",
+        "zh-CN": "智能体团队协作"
+      },
+      "description": {
+        "default": "An executable multi-agent workflow with in-process agent group chat, peer-to-peer Q&A messaging, default-on configurable kickoff discussions, user-selected model pools, resilient model routing, serialized versioned checkpoints, permission-checked host tools, resumable state, and streamed progress.",
+        "zh-CN": "可执行的多智能体团队工作流：支持子代理群聊讨论会（默认开启、可手动关闭）、进程内点对点互聊与消息总线、防死循环熔断、用户选择模型池、韧性模型路由、串行化版本检查点、宿主权限工具、断点续跑与实时进度。"
+      },
+      "author": "qwq416",
+      "repository": "https://github.com/QWQ416/aicode-",
+      "license": "MIT",
+      "tags": [
+        "agent",
+        "tool",
+        "skill",
+        "integration"
+      ],
+      "version": "1.7.39",
+      "min_plugin_api_version": "1.10.0"
+    },
+    {
+      "id": "lianghuan2191-hub.free-media",
+      "name": {
+        "default": "Free Image & Video",
+        "zh-CN": "免费生图生视频"
+      },
+      "description": {
+        "default": "A multi-provider image and video creation workspace for Agnes, SenseNova and Doubao Seedream/Seedance, with encrypted multi-key rotation and asynchronous task history.",
+        "zh-CN": "多供应商免费生图生视频工作台，支持 Agnes、商汤 SenseNova、豆包 Seedream/Seedance，提供加密多 Key 轮询、失败冷却、异步任务与作品历史。"
+      },
+      "author": "lianghuan2191-hub",
+      "repository": "https://github.com/lianghuan2191-hub/aicode-video",
+      "logo": "https://raw.githubusercontent.com/lianghuan2191-hub/aicode-video/main/icons/free-media.png",
+      "homepage": "https://github.com/lianghuan2191-hub/aicode-video",
+      "license": "MIT",
+      "tags": [
+        "tool",
+        "ui",
+        "skill"
+      ],
+      "version": "1.3.0",
+      "min_plugin_api_version": "1.0.0"
+    },
+    {
+      "id": "kilon.agent-vscreen",
+      "name": {
+        "default": "Agent-VScreen Background Operation",
+        "zh-CN": "Agent-VScreen 后台操作"
+      },
+      "description": {
+        "default": "Operate apps on an invisible background screen (tap, swipe, type, screenshot, watch) without taking over the main screen. Requires the Agent-VScreen app with Shizuku.",
+        "zh-CN": "让 AI 在不可见的后台副屏上打开、查看和操作手机应用（点、滑、输入、截图、盯守），不占用主屏。需安装 Agent-VScreen App 并用 Shizuku 运行服务。"
+      },
+      "author": "kilon",
+      "repository": "https://github.com/wzhen1993/agent-vscreen",
+      "logo": "https://raw.githubusercontent.com/wzhen1993/agent-vscreen/main/icons/icon.png",
+      "homepage": "https://github.com/wzhen1993/agent-vscreen",
+      "license": "MIT",
+      "tags": [
+        "tool",
+        "ui"
+      ],
+      "version": "1.4.1",
+      "min_plugin_api_version": "1.0.0"
+    },
+    {
+      "id": "losting886.toybox",
+      "name": {
+        "default": "ToyBox · B站 Toy 乐园",
+        "zh-CN": "Toy 乐园 · 流光扩展"
+      },
+      "description": {
+        "default": "Bilibili Toy arcade and ShortFlow extension: hot recommendations, weekly picks, categories, search, native in-page Toy sandbox with landscape mode, cover-palette Aurora UI, local saves, official unlock helper, offline packs, and AI tools.",
+        "zh-CN": "B 站 Toy 互动作品乐园，也是流光视频的可扩展库插件：安装后在流光底部自动新增「Toy」导航栏，也可独立使用。内置热门推荐、分类广场、每周必玩与往期、搜索、详情与真实评论、无 iframe 原生 Toy 沙箱运行（横屏旋转、图片同源化、本地持久存档与排行榜桥、桌面 UA 切换）、官方解锁助手（真实状态查询与一键官方互动复检）、公开离线包与 GitHub 开源源码下载、Aurora 极光主题、159 项真实功能与 12 个 AI 工具。尊重创作者规则：不解密受限作品、不伪造三连解锁。"
+      },
+      "author": "losting886",
+      "repository": "https://github.com/losting886/toybox",
+      "logo": "https://raw.githubusercontent.com/losting886/toybox/main/icons/icon.png",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "tool"
+      ],
+      "version": "1.0.2"
+    },
+    {
+      "id": "mo-557.container-space-manager",
+      "name": {
+        "default": "Container Space Manager",
+        "zh-CN": "容器空间管理"
+      },
+      "description": {
+        "default": "Browse the AiCode container filesystem (not workspaces or phone storage), inspect usage, preview files and archives, move empty directories and caches to the trash before permanent deletion, and use AI analysis plus read-only/execute chat.",
+        "zh-CN": "浏览 AiCode 容器文件系统（不含工作区与手机存储），查看占用、预览文件与压缩包；空目录和缓存清理先移入回收站，支持 AI 分析与只读/执行对话。"
+      },
+      "author": "mo-557",
+      "repository": "https://github.com/mo-557520/aicode-container-space-manager",
+      "logo": "https://raw.githubusercontent.com/mo-557520/aicode-container-space-manager/main/src/assets/icon.png",
+      "homepage": "https://github.com/mo-557520/aicode-container-space-manager",
+      "license": "MIT",
+      "tags": [
+        "tool",
+        "ui"
       ],
       "version": "1.0.0",
       "min_plugin_api_version": "1.0.0"
